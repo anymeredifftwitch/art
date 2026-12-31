@@ -1430,5 +1430,17 @@
       "youtube_short_id": "62DNyQwmkrI",
       "timestamp": "2026-12-30T23:43:47.913011"
     }
+  ],
+  "2026-12-31": [
+    {
+      "twitch_clip_id": "RudeRelentlessGaurBCWarrior-sUIsjjxo6ArEDLk5",
+      "youtube_short_id": "xB9a-GVX-nQ",
+      "timestamp": "2026-12-31T20:26:43.291058"
+    },
+    {
+      "twitch_clip_id": "WanderingCourageousAlbatrossNotATK-F8A4uDAJS_mfdiTS",
+      "youtube_short_id": "tc-DYJDxPWk",
+      "timestamp": "2026-12-31T20:29:31.666973"
+    }
   ]
 }
