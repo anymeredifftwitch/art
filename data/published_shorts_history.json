@@ -1454,5 +1454,17 @@
       "youtube_short_id": "jEW5OJ0ncNY",
       "timestamp": "2027-01-01T20:47:54.780762"
     }
+  ],
+  "2027-01-02": [
+    {
+      "twitch_clip_id": "LitigiousEnergeticSamosaPupper-M-nZ41QVk9Ws439i",
+      "youtube_short_id": "FLJ21RdvL8M",
+      "timestamp": "2027-01-02T18:53:10.523915"
+    },
+    {
+      "twitch_clip_id": "HealthySlickSnoodAMPTropPunch-KT7-1-Pk95yWRaXP",
+      "youtube_short_id": "zB0tSqVjysU",
+      "timestamp": "2027-01-02T18:56:15.263543"
+    }
   ]
 }
